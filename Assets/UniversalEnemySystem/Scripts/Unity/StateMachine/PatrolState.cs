@@ -54,7 +54,7 @@ namespace UnEnemySystem.Unity.StateMachine
             }
 
             mover.Move(new MoveContext(
-                patrolPoints[currentPointIndex].position.ToSystem(),
+                patrolPoints[currentPointIndex].position.ToVec3(),
                 enemy.Config.MovementSpeed));
         }
     }

@@ -18,7 +18,7 @@ namespace UnEnemySystem.Unity.StateMachine
 
         public void Enter()
         {
-            mover.Move(new MoveContext(enemy.LastKnownTargetPosition.ToSystem(), enemy.Config.MovementSpeed));
+            mover.Move(new MoveContext(enemy.LastKnownTargetPosition.ToVec3(), enemy.Config.MovementSpeed));
             enemy.ClearCurrentTarget();
         }
 

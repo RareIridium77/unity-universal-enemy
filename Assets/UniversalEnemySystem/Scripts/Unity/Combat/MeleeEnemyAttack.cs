@@ -30,8 +30,8 @@ namespace UnEnemySystem.Unity.Combat
                 var context = new DamageContext(
                     damage,
                     null,
-                    target.position.ToSystem(),
-                    direction.ToSystem(),
+                    target.position.ToVec3(),
+                    direction.ToVec3(),
                     DamageType.Physical);
 
                 damageable.TakeDamage(context);

@@ -2,6 +2,9 @@
 
 namespace UnEnemySystem.Interfaces
 {
+    /// <summary>
+    /// Custom Vec3 unit
+    /// </summary>
     public readonly struct Vec3
     {
         public readonly float X;

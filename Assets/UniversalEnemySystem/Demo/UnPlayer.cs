@@ -8,6 +8,11 @@ namespace UnEnemySystem.Demo
     [RequireComponent(typeof(CharacterController))]
     public class UnPlayer : MonoBehaviour, IDamageable, IDamageCauser
     {
+        /// Stupid ahh player
+        /// Controlable
+        /// Damageable, Damage causer (can't cause now, no attack function)
+        /// No camera controls
+        
         public float Speed = 2f;
         public float MouseSensitivity = 120f;
         public float MaxHealth = 100f;
@@ -17,7 +22,7 @@ namespace UnEnemySystem.Demo
         private float verticalVelocity;
         private Vector3 startPosition;
 
-        public Vec3? Position => transform.position.ToSystem();
+        public Vec3? Position => transform.position.ToVec3();
 
         private void Awake()
         {

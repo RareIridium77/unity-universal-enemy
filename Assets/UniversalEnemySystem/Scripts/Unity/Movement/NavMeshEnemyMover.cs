@@ -22,7 +22,7 @@ namespace UnEnemySystem.Unity.Movement
         {
             agent.speed = context.Speed;
             agent.isStopped = false;
-            agent.SetDestination(context.Destination.ToUnity());
+            agent.SetDestination(context.Destination.ToVector3());
         }
 
         public void Stop()

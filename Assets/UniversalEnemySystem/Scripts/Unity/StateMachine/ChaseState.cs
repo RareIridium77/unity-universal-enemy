@@ -37,7 +37,7 @@ namespace UnEnemySystem.Unity.StateMachine
                 return;
             }
 
-            mover.Move(new MoveContext(target.position.ToSystem(), enemy.Config.MovementSpeed));
+            mover.Move(new MoveContext(target.position.ToVec3(), enemy.Config.MovementSpeed));
         }
 
         public void Exit()

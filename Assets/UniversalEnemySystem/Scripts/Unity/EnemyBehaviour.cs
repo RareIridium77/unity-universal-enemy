@@ -9,6 +9,10 @@ using UnEnemySystem.Unity.Movement;
 using UnEnemySystem.Unity.StateMachine;
 using UnityEngine;
 
+#if UNITY_EDITOR
+using static UnityEditor.Handles;
+#endif
+
 namespace UnEnemySystem.Unity
 {
     [RequireComponent(typeof(NavMeshEnemyMover))]
@@ -136,7 +140,7 @@ namespace UnEnemySystem.Unity
             Gizmos.DrawWireSphere(transform.position, config.AttackDistance);
 
 #if UNITY_EDITOR
-            UnityEditor.Handles.Label(transform.position + Vector3.up * 2f, Application.isPlaying ? CurrentState.ToString() : "Enemy");
+            Label(transform.position + Vector3.up * 2f, Application.isPlaying ? CurrentState.ToString() : "Enemy");
 #endif
         }
     }
